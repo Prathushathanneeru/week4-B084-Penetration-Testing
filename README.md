@@ -43,23 +43,36 @@ The main objective was to understand how security weaknesses could affect applic
 - Examined the website's `robots.txt` file.
 - Identified publicly disclosed directories.
 - Discovered paths related to the patient portal, staff section and backup directory.
+  <img width="737" height="307" alt="image" src="https://github.com/user-attachments/assets/e1c51e4e-a35f-49a9-bb87-d5c00c748b53" />
+
 
 ### 2. Patient Login Testing
 - Analysed the patient login page.
 - Identified username enumeration through different login responses.
 - Observed a MySQL error during input testing.
 - Identified a reported SQL injection vulnerability that allowed login bypass.
+<img width="1248" height="673" alt="image" src="https://github.com/user-attachments/assets/b8941ce4-b52a-44dd-ab7b-d88dc265ba6e" />
+
+<img width="1907" height="967" alt="image" src="https://github.com/user-attachments/assets/fa236f47-c057-48ee-bee6-ab9fff15e728" />
+
 
 ### 3. PDF Password Security Assessment
 - Identified three PDF reports accessible through the patient portal.
 - Extracted password hashes using Networkwalks Hash Calculator.
 - Performed password auditing using Networkwalks Password Cracker.
 - Used John the Ripper wordlists to test password strength.
+<img width="993" height="837" alt="image" src="https://github.com/user-attachments/assets/638464d5-c1ab-4f09-9bdc-04a59ac2dbf1" />
+
+<img width="991" height="836" alt="image" src="https://github.com/user-attachments/assets/e8e1c6da-a2a8-4d87-909c-976a4e999140" />
+
+<img width="987" height="836" alt="image" src="https://github.com/user-attachments/assets/3812cdb9-5b74-4d74-a5b8-70e79a8795b3" />
+
 
 ### 4. PDF Metadata Analysis
 - Created an unlocked working copy of a PDF for metadata inspection.
 - Used ExifTool to examine document metadata.
 - Identified internal information that revealed a clue about the database backup directory.
+  
 
 ### 5. Database Backup Analysis
 - Examined the exposed `/old/` directory.
